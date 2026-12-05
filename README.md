@@ -135,4 +135,9 @@ Duplicate legacy front-end copies under `apps/` were removed to avoid stale auth
 
 ## PostgreSQL / Prisma production setup
 
+
+
+https://grabngo-mu1w.onrender.com/vendor?utm_source=chatgpt.com vendor portal
+https://grabngo-mu1w.onrender.com/  student portal
+https://grabngo-mu1w.onrender.com/admin?utm_source=chatgpt.com admin portal
 The backend now uses PostgreSQL through Prisma for runtime persistence. Follow [PRISMA_MIGRATION.md](PRISMA_MIGRATION.md) for local setup, one-time catalog/legacy import, account provisioning and Render deployment. Do not run the legacy JSON importer on every deployment.
